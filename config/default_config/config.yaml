@@ -1,0 +1,4 @@
+baseUrl: "http://127.0.0.1:3080"
+apiKey: ""
+taskPollIntervalMs: 2000
+taskTimeoutSeconds: 600

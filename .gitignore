@@ -1,0 +1,12 @@
+# Local runtime config
+/config/config.yaml
+
+# Runtime cache and logs
+/tmp/
+/logs/
+*.log
+
+# Codex local task state
+/.codex/
+
+api.md
